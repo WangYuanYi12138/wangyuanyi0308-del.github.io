@@ -284,6 +284,26 @@ body:has(dialog[open]){overflow:hidden}
 #effectVideo{display:block;width:100%;height:100%;object-fit:contain}
 @media(hover:hover){.shapeFilm:not(:hover) #effectToggle[data-paused=false]:not(:focus-visible){opacity:0}}
 @media(max-width:850px){#oswork #effect{grid-template-columns:minmax(0,1fr)}.versions figcaption b{font-size:5.55vw}.versions .artZoom{aspect-ratio:1.1}}
+
+@font-face{font-family:Portfolio-OS;src:url("assets/newsreader.woff2") format("woff2");font-style:normal;font-weight:200 800;font-display:swap}
+#nothing-os .versions figcaption b{font-family:Portfolio-OS,Georgia,serif;font-weight:400;letter-spacing:-.035em;font-variant-numeric:lining-nums proportional-nums;font-optical-sizing:none;font-variation-settings:"opsz" 36;line-height:1.02}
+.evidence{margin-top:clamp(28px,5vw,84px);color:#202420}
+.evidence h3{font-size:clamp(22px,3.2vw,48px);letter-spacing:-.045em;margin:0 0 .38em;line-height:1.12}
+.evidence p,.evidenceNote{font-size:clamp(13px,1.17vw,17px);line-height:1.65;margin:.45rem 0;color:#455049}
+.evidenceKicker{display:block;margin:0 0 .85rem;font:600 11px/1.2 monospace;letter-spacing:.09em;color:#57655a}
+.evidence .credit{flex-wrap:wrap;gap:6px 12px;margin-top:12px}
+.evidenceMedia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,28px);margin-top:clamp(16px,2vw,28px)}
+.evidenceMedia figure,.qqEvidence{margin:0;min-width:0}
+.evidenceMedia figcaption,.qqEvidence figcaption{margin-top:.65em;font-size:12px;line-height:1.55;color:#46534a}
+.evidenceMedia .evidenceZoom{aspect-ratio:2 / 3;background:#12200d}
+.evidenceMedia .evidenceZoom img,.qqEvidence .evidenceZoom img{object-fit:contain}
+.qqEvidence{border:1px solid #25386624;border-radius:clamp(14px,1.6vw,26px);padding:clamp(12px,2vw,30px);background:#eaf0fc;align-self:center}
+.qqEvidence .artZoom{aspect-ratio:803 / 492;background:#eef3fc}
+.qqEvidence .evidenceKicker{color:#344d82}
+.feedDemo{margin-top:16px}
+.feedDemo summary{cursor:pointer;font-weight:650;font-size:13px;color:#344d82}
+.feedDemo .flowShow{width:min(100%,510px);margin-top:14px}
+.portfolioPage .credit a{white-space:normal}
 </style>
 <body><div class="bar"><a class="backAll" href="#work">← 全部项目</a><a id="projectTop" href="#work"></a><a href="#top"><b>Keven Wang</b></a><button class="pill" onclick="menu.showModal()">Menu</button></div>
 <header id="top"><h1><svg viewBox="0 0 1300 235" role="img" aria-label="Keven Wang"><text x="33" y="185" textLength="1220" lengthAdjust="spacingAndGlyphs" font-family="Arial" font-weight="bold" font-size="234" letter-spacing="-19" fill="currentColor">Keven Wang</text></svg></h1>
@@ -349,18 +369,27 @@ body:has(dialog[open]){overflow:hidden}
 <figcaption><b>itel OS</b><span>itel</span></figcaption></figure></div>
 <div class="brief"><h3>海外手机上的<br>三个日常场景</h3><div>
 <h4>叫车和搜索，少打开一个 App</h4><p>我参与把 Facemoji、Gojek 和 Yandex 接入系统。我们把常用服务放到桌面负一屏和语音助手里，让用户能从系统直接发起操作。</p>
-<h4>识别并拦截干扰使用的广告</h4><p>我参与搭建第三方应用的广告治理体系，广告识别率达到 80%，拦截率达到 90%。</p>
+<h4>识别并拦截干扰使用的广告</h4><p>我参与搭建第三方应用的广告治理体系，项目测试中，广告识别率达到 80%，拦截率达到 90%。</p>
 <h4>横屏看视频时，肩键能做什么？</h4><p>我为 Infinix GT 30 设计了视频播放场景的肩键交互，并申请了专利。</p>
-</div></div><div class="credit">品牌配图取自官网，展示各系统的视觉风格。<a target="_blank" rel="noopener noreferrer" href="https://www.infinixmobility.com/xos/">Infinix ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.tecno.com/hios/">TECNO ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.itel-life.com/products/phone/s-series/s25/">itel ↗</a></div></section>
+</div></div><div class="credit">品牌配图取自官网，展示各系统的视觉风格。<a target="_blank" rel="noopener noreferrer" href="https://www.infinixmobility.com/xos/">Infinix ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.tecno.com/hios/">TECNO ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.itel-life.com/products/phone/s-series/s25/">itel ↗</a></div>
+<div class="evidence"><span class="evidenceKicker">INFINIX / INDIA LAUNCH MATERIALS</span>
+<h3>Infinix GT 30 5G+</h3>
+<p>印度发布物料一边用渐变与绿色背光呈现 Cyber Mecha 2.0，一边把 GT 肩键放进横屏场景，并明确列出视频播放。同期预热的留档也提到 Gradient 渐变灯效；它是背部 Mecha Lights 的一种模式，不是肩键交互。</p>
+<div class="evidenceMedia"><figure><button class="artZoom evidenceZoom" type="button" aria-label="放大：Infinix GT 30 5G+ 的 Mecha Lights 宣传图" data-source="https://www.flipkart.com/infinix-gt-30-5g-cyber-blue-256-cyber-blue-gb/p/itm6b6c624adbfc7"><img src="assets/gt30-mecha-lights.webp" alt="Infinix GT 30 5G+ 的 Mecha Lights 宣传图" loading="lazy"><span class="enlarge" aria-hidden="true">＋</span></button><figcaption>01 · Mecha Lights / 印度版官方商品物料</figcaption></figure>
+<figure><button class="artZoom evidenceZoom" type="button" aria-label="放大：Infinix GT 30 5G+ 肩键宣传图，列出视频播放用途" data-source="https://www.flipkart.com/infinix-gt-30-5g-cyber-blue-256-cyber-blue-gb/p/itm6b6c624adbfc7"><img src="assets/gt30-shoulder-triggers.webp" alt="Infinix GT 30 5G+ 肩键宣传图，列出视频播放用途" loading="lazy"><span class="enlarge" aria-hidden="true">＋</span></button><figcaption>02 · GT 肩键 / 宣传图明确列出视频播放</figcaption></figure></div>
+<div class="credit"><a target="_blank" rel="noopener noreferrer" href="https://www.flipkart.com/infinix-gt-30-5g-cyber-blue-256-cyber-blue-gb/p/itm6b6c624adbfc7">Flipkart 商品物料 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.mymobileindia.com/infinix-gt-30-5g-launching-on-august-8-flipkart-reveals-key-specs-colour-and-features/">印度预热留档：Gradient ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.infinixmobility.com/gt-30">Infinix 全球产品页 ↗</a></div></div>
+</section>
 <div class="endNav"><a href="#work">← 全部项目</a><a href="#qq-browser">QQ 浏览器 →</a></div></div><div class="portfolioPage" role="region" aria-label="腾讯" hidden id="qq-browser"><section class="opening qPage"><div class="subhead"><h2>QQ 浏览器</h2><p>腾讯 · 产品实习生<br>2024.02 — 2024.05</p></div>
 <div class="featureStory">
-<div class="flowShow"><div class="flowPhone"><div class="flowTop"><img src="assets/64e2aa8eeb8116350ff19bba.png" alt="QQ 浏览器"></div>
-<div class="flowView"><div class="paperStack"><div class="storyArticle"><b>日落时分的海湾</b><div class="bay"></div><i></i><i></i><i></i><small>全文完</small></div><div class="storyVideo"><span>▶</span><small>视频流</small></div></div></div>
-<button type="button" id="tryFeed" aria-pressed="false">↑ 上滑看视频</button></div></div>
+<figure class="qqEvidence"><span class="evidenceKicker">TENCENT / OFFICIAL PRODUCT REFERENCE</span>
+<button class="artZoom evidenceZoom" type="button" aria-label="放大：腾讯官方展示：QQ 浏览器首页视频卡和沉浸式横竖版视频" data-source="https://i.gtimg.cn/ams-web/xq/Tencentkandiansaleskit.pdf#page=23"><img src="assets/qq-official-video-feed-2020.webp" alt="腾讯官方展示：QQ 浏览器首页视频卡和沉浸式横竖版视频" loading="lazy"><span class="enlarge" aria-hidden="true">＋</span></button>
+<figcaption>QQ 浏览器·看点：从信息流视频卡到沉浸视频。腾讯广告官方公开物料（2020，截取第 23 页），不是 2024 年实验版本截图。<a target="_blank" rel="noopener noreferrer" href="https://i.gtimg.cn/ams-web/xq/Tencentkandiansaleskit.pdf#page=23">原图出处 ↗</a></figcaption></figure>
 <div class="storyCopy"><h3>读完一篇文章，<br>再滑一下。</h3>
 <p>用户从推送点进来，读完文章就离开了。我重新设计了图文落地页，把视频流接在文章末尾。手指沿着阅读的方向再滑一次，就能接着看视频。</p>
 <div class="numbers"><div><b>+2.32%</b>视频分发时长</div><div><b>+5.56%</b>滑动浏览短视频的用户</div></div>
-<div class="credit">A/B 测试结果 · 页面为交互示意<a target="_blank" rel="noopener noreferrer" href="https://browser.qq.com/">QQ 浏览器 ↗</a></div></div></div></section>
+<div class="credit">2024 年项目 A/B 测试结果<a target="_blank" rel="noopener noreferrer" href="https://browser.qq.com/">QQ 浏览器 ↗</a></div></div></div><details class="feedDemo"><summary>查看当时的交互流程示意（非官方截图）</summary><div class="flowShow"><div class="flowPhone"><div class="flowTop"><img src="assets/64e2aa8eeb8116350ff19bba.png" alt="QQ 浏览器"></div>
+<div class="flowView"><div class="paperStack"><div class="storyArticle"><b>日落时分的海湾</b><div class="bay"></div><i></i><i></i><i></i><small>全文完</small></div><div class="storyVideo"><span>▶</span><small>视频流</small></div></div></div>
+<button type="button" id="tryFeed" aria-pressed="false">↑ 上滑看视频</button></div></div></details></section>
 <div class="endNav"><a href="#work">← 全部项目</a><a href="#trip-tiktok">Trip.com × TikTok →</a></div></div><div class="portfolioPage" role="region" aria-label="国际火车票" hidden id="trip-tiktok"><section class="opening tripPage"><div class="subhead"><h2>Trip.com <i>×</i> TikTok</h2><p>携程 · 国际火车票用户增长实习生<br>2024.05 — 2024.08</p></div>
 <div class="featureStory"><div class="ticketShow"><span class="railPass"><span class="boarding"><img src="assets/5250822fea3a6bc810954ac3.png" alt="Trip.com"><i>×</i><img src="assets/bbc11ec2309f967bbf965ecc.svg" alt="TikTok"></span><span class="stamp" aria-hidden="true"></span></span><div class="railInfo"><span>TIKTOK</span><i></i><span>TRIP.COM</span></div></div><div class="storyCopy">
 <h3>从一条短视频<br>到一张火车票。</h3><p>我从零搭建了 TikTok 官方账号到 Trip.com 的拉新路径，和 TrainPal 账号及当地创作者一起做内容。我们把用户可以直接搜索的关键词放进帖子，让感兴趣的人回到 Trip.com 找到对应的火车票。</p>
