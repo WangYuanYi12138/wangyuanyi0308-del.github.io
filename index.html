@@ -304,6 +304,87 @@ body:has(dialog[open]){overflow:hidden}
 .feedDemo summary{cursor:pointer;font-weight:650;font-size:13px;color:#344d82}
 .feedDemo .flowShow{width:min(100%,510px);margin-top:14px}
 .portfolioPage .credit a{white-space:normal}
+
+.ime{--ime-ink:#142b4f;--ime-muted:#405773;--ime-blue:#254aba;background:#edf2fc;border:1px solid #263f7d21;border-radius:clamp(18px,2.3vw,34px);padding:clamp(16px,3.4vw,50px);color:var(--ime-ink);scroll-margin-top:80px}
+.ime .imeBrand{display:flex;align-items:center;flex-wrap:wrap;gap:10px 13px;margin-bottom:16px}
+.imeBrand img{width:clamp(75px,8vw,109px);height:auto;display:block}
+.imeBrand .imeKicker{font:600 10px/1.4 ui-monospace,monospace;letter-spacing:.09em;color:#405773}
+.imeTop{display:grid;grid-template-columns:minmax(0,1fr) minmax(225px,.83fr);gap:clamp(22px,4vw,68px);align-items:center}
+.ime h3{color:var(--ime-ink);font-size:clamp(31px,4.6vw,68px);line-height:1.06;margin:0 0 13px;letter-spacing:-.059em}
+.ime p{color:var(--ime-muted);max-width:none;margin:0;font-size:clamp(14px,1.17vw,17px)}
+.ime .imeSub{max-width:34em}
+.ime .imeOwn{margin-top:15px;color:#244385}
+.imeDemo{background:#dfe8fa;border-radius:18px;padding:clamp(10px,1.7vw,23px);display:grid;gap:8px;min-width:0}
+.imeToggle{display:grid;grid-template-columns:1fr 1fr;gap:2px;border-radius:12px;background:#edf3ff;padding:3px}
+.imeToggle button{min-height:38px;border:0;border-radius:9px;padding:6px 4px;background:transparent;color:#425979;font-family:inherit;font-size:clamp(11px,1vw,13px);font-weight:600;line-height:1.3;cursor:pointer}
+.imeToggle button[aria-pressed=true]{background:#294db6;color:#fff}
+.imeToggle button:focus-visible{outline:2px solid #152c71;outline-offset:2px}
+.imeScreen{height:clamp(198px,22vw,320px);position:relative;overflow:hidden;border-radius:12px;background:#f8faff;isolation:isolate;border:1px solid #6076ad23}
+.imeField{margin:10px 11px;padding:9px 10px;border-radius:8px;background:#e8edf7;color:#3b5174;font:600 12px/1.25 system-ui,sans-serif}
+.imeMessages{display:grid;gap:6px;margin:0 11px}
+.imeMessages span{display:block;width:max-content;max-width:100%;padding:6px 8px;border-radius:7px;background:#edf2f9;color:#384f70;font:500 11px/1.25 system-ui,sans-serif}
+.imeMessages span:nth-child(2){background:#e3edff;justify-self:end}
+.imeMessages .imeLast{position:absolute;left:11px;bottom:43%;z-index:0}
+.imeKeys{position:absolute;inset:auto 0 0;display:flex;flex-direction:column;gap:4px;padding:6px 9px 9px;background:#ddd0df;color:#492f4f;transition:padding .32s ease,background .32s ease,color .32s ease;box-shadow:0 -2px 14px #26325018}
+.imeKeys span{display:block;min-width:0}
+.imeTools{display:flex;gap:10px;justify-content:space-between;font:600 10px/1.25 system-ui;align-items:center;padding:6px 1px}
+.imeRow{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px}
+.imeRow:nth-of-type(3){padding-inline:3%}.imeRow:nth-of-type(4){padding-inline:7%}
+.imeRow span{text-align:center;font:600 11px/1 system-ui;background:#fff9;padding:6px 0;border-radius:4px;transition:padding .32s ease}
+.imeDemo[data-mode=after] .imeKeys{background:#dce6fa;color:#253c66}
+.imeDemo[data-mode=after] .imeTools{padding-block:2px}
+.imeDemo[data-mode=after] .imeRow span{padding-block:4px}
+.imeDemo .imeState{color:#344d74;min-height:2.65em;font-size:12px;line-height:1.35}
+.imeCards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.2vw,18px);margin-top:clamp(20px,3vw,38px)}
+.imeCards .imeItem{border-top:1px solid #7586ad5f;padding-top:10px}
+.imeCards h4{color:#163564;font-size:clamp(15px,1.35vw,20px);margin:0 0 5px}
+.imeCards p{font-size:clamp(12px,1.01vw,15px);line-height:1.55}
+.imeBriefLink{display:inline-block;margin-top:5px;color:#294db6;text-decoration:underline;text-underline-offset:3px}
+.ime .imeNote{font-size:11px;margin-top:18px;color:#495f7a}
+@media(max-width:700px){.imeTop{grid-template-columns:minmax(0,1fr)}.imeCards{grid-template-columns:minmax(0,1fr)}.imeCards .imeItem{padding:9px 0}.imeScreen{height:235px}}
+@media(prefers-reduced-motion:reduce){.imeKeys,.imeRow span{transition:none}}
+
+.imeSimple .imeCards .imeItem{padding:12px 0 0}
+.imeSimple .imeCards h4{margin:0;line-height:1.4}
+.partnerCase{background:#f8f0ed;border:1px solid #efded7;border-radius:24px}
+.partnerCase .evidenceKicker{color:#98482c}
+.partnerCase h3{margin-bottom:12px}
+.partnerCase .partnerIntro{max-width:45em}
+.partnerFigure{margin:24px 0 0}
+.partnerCompare{display:grid;gap:10px}
+.partnerLane{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center;border-radius:12px;padding:15px}
+.oldLane{background:#fff9f5;color:#554741}
+.newLane{background:#762e23;color:#fff7f0}
+.partnerLabel{font-weight:700;font-size:clamp(12px,1.15vw,15px)}
+.partnerSteps{display:flex;flex-wrap:wrap;align-items:center;gap:6px 19px}
+.partnerSteps>span{position:relative;display:inline-block;padding:6px 9px;border:1px solid #9f67554f;border-radius:6px;font-size:clamp(12px,1.13vw,15px);line-height:1.25}
+.newLane .partnerSteps>span{border-color:#fdc4b48c}
+.partnerSteps>span:not(:last-child)::after{content:'›';position:absolute;left:calc(100% + 6px);top:50%;transform:translateY(-52%);opacity:.85}
+.partnerFigure figcaption{margin-top:9px;color:#614e46;font-size:12px}
+@media(max-width:620px){.partnerLane{grid-template-columns:1fr;gap:8px;padding:11px}.partnerSteps{gap:8px 12px}.partnerSteps>span{padding:4px 5px}.partnerSteps>span:not(:last-child)::after{left:calc(100% + 3px)}.imeSimple .imeCards{gap:10px}}
+
+.adCase{background:#201b18;color:#f9eee3;border-radius:24px;overflow:hidden}
+.adCase h3,.adCase h4,.adCase p{color:inherit}
+.adCase .evidenceKicker{color:#f7a65d}
+.adSplit{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(22px,3vw,50px);align-items:center}
+.adCopy .adLede{font-weight:650;font-size:clamp(16px,1.55vw,22px);margin:0 0 13px}
+.adCopy>p:not(.adLede),.adPrinciples p{color:#eadbca;line-height:1.58}
+.adPrinciples{display:grid;gap:14px;margin-top:22px}
+.adPrinciples>div{border-top:1px solid #fff3e937;padding-top:10px}
+.adPrinciples h4{margin:0 0 4px;font-size:clamp(14px,1.21vw,17px)}
+.adPrinciples p{margin:0;font-size:clamp(13px,1.06vw,15px)}
+.adPhoto{margin:0;min-width:0}
+.adPhotoFrame{overflow:hidden;aspect-ratio:912/941;border-radius:14px;background:#33261e}
+.adPhotoFrame img{display:block;max-width:none;width:183.333%;height:100%;transform:translateX(-45.455%);}
+.adPhoto figcaption{margin-top:8px;color:#dfcaba;font-size:12px}
+.partnerStory{margin-top:24px}
+.partnerVisual{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:#f1e3dd;padding:clamp(12px,3vw,30px);border-radius:16px}
+.partnerVisual figure{margin:0;min-width:0;justify-self:center;max-width:230px}
+.partnerVisual img{display:block;width:100%;height:auto;border:4px solid #23201e;border-radius:14px;box-shadow:0 8px 20px #35231f35}
+.partnerVisual figcaption{margin-top:11px;line-height:1.35;color:#55382f;letter-spacing:0;font-size:clamp(12px,1.12vw,15px)}
+.partnerVisual figcaption b{color:#98482c;margin-right:3px}
+.partnerCredit{color:#614e46;font-size:12px;margin-top:6px}
+@media(max-width:700px){.adSplit{grid-template-columns:1fr}.adPhoto{max-width:470px}.partnerVisual img{border-width:3px}.partnerVisual{gap:9px}}
 </style>
 <body><div class="bar"><a class="backAll" href="#work">← 全部项目</a><a id="projectTop" href="#work"></a><a href="#top"><b>Keven Wang</b></a><button class="pill" onclick="menu.showModal()">Menu</button></div>
 <header id="top"><h1><svg viewBox="0 0 1300 235" role="img" aria-label="Keven Wang"><text x="33" y="185" textLength="1220" lengthAdjust="spacingAndGlyphs" font-family="Arial" font-weight="bold" font-size="234" letter-spacing="-19" fill="currentColor">Keven Wang</text></svg></h1>
@@ -367,11 +448,76 @@ body:has(dialog[open]){overflow:hidden}
 <figcaption><b>HiOS</b><span>TECNO</span></figcaption></figure><figure>
 <button class="artZoom" type="button" aria-label="放大查看 itel OS itel" data-source="https://www.itel-life.com/products/phone/s-series/s25/"><img src="assets/e6fa56b18ca22730c335d43f.webp" alt="itel OS · itel"><span class="enlarge" aria-hidden="true">＋</span></button>
 <figcaption><b>itel OS</b><span>itel</span></figcaption></figure></div>
-<div class="brief"><h3>海外手机上的<br>三个日常场景</h3><div>
-<h4>叫车和搜索，少打开一个 App</h4><p>我参与把 Facemoji、Gojek 和 Yandex 接入系统。我们把常用服务放到桌面负一屏和语音助手里，让用户能从系统直接发起操作。</p>
-<h4>识别并拦截干扰使用的广告</h4><p>我参与搭建第三方应用的广告治理体系，项目测试中，广告识别率达到 80%，拦截率达到 90%。</p>
+<div class="brief"><h3>海外手机上的<br>日常体验</h3><div>
+<h4>让系统接住第三方服务</h4><p>从 Gojek 叫车、Yandex 搜索，到 Lazada 购物合作方案，探索怎么让常用服务少绕几步。<br><a class="imeBriefLink" href="#partner-experience">看第三方合作案例 ↓</a></p>
+<h4>让预装键盘融进系统</h4><p>与百度 Facemoji 一起打磨预装输入体验。<br><a class="imeBriefLink" href="#input-method-case">看输入法项目 ↓</a></p><h4>广告治理</h4><p>我参与搭建第三方应用的广告治理体系，项目测试中，广告识别率达到 80%，拦截率达到 90%。<br><a class="imeBriefLink" href="#ad-governance">看广告治理案例 ↓</a></p>
 <h4>横屏看视频时，肩键能做什么？</h4><p>我为 Infinix GT 30 设计了视频播放场景的肩键交互，并申请了专利。</p>
 </div></div><div class="credit">品牌配图取自官网，展示各系统的视觉风格。<a target="_blank" rel="noopener noreferrer" href="https://www.infinixmobility.com/xos/">Infinix ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.tecno.com/hios/">TECNO ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.itel-life.com/products/phone/s-series/s25/">itel ↗</a></div>
+
+<section class="evidence adCase" id="ad-governance" aria-labelledby="ad-title">
+<div class="adSplit"><div class="adCopy">
+<span class="evidenceKicker">TRANSSION / SYSTEM EXPERIENCE</span>
+<h3 id="ad-title">广告治理</h3>
+<p class="adLede">让正常使用不被第三方广告打断。</p>
+<p>打开 App 时晃了一下手机，就被带到了另一个应用；有时什么都没点，后台弹窗也会盖住当前页面。问题不只是广告多，而是系统把没有明确意图的动作，当成了用户愿意跳转。</p>
+<div class="adPrinciples"><div><h4>先处理最打断的场景</h4><p>优先识别摇一摇跳转和后台突然弹出的广告，不做一刀切屏蔽。</p></div>
+<div><h4>把跳不跳的决定还给用户</h4><p>按场景限制动作触发；遇到需要确认的跨应用跳转，先让用户选择。主动点击和自愿观看激励视频，不按同样规则拦截。</p></div></div>
+</div><figure class="adPhoto"><div class="adPhotoFrame"><img src="assets/ad-governance-scene.webp" alt="手持手机时看到摇一摇跳转广告的场景还原"></div><figcaption>摇一摇广告 · 场景还原</figcaption></figure></div>
+</section>
+<section class="evidence ime" id="input-method-case" aria-labelledby="ime-title">
+  <div class="imeTop">
+    <div>
+      <div class="imeBrand"><img src="assets/baidu-logo.png" alt="百度" width="202" height="66"><span class="imeKicker">TRANSSION × BAIDU FACEMOJI / OS 15.1</span></div>
+      <h3 id="ime-title">让预装键盘<br>更像系统的一部分。</h3>
+      <p class="imeSub">输入法是每天都要用的界面，却也是最容易暴露第三方应用和系统割裂的地方。我们和百度 Facemoji 一起打磨预装键盘，让它在不同场景里都更像系统自带的体验。</p>
+    </div>
+    <div class="imeDemo" data-mode="before">
+      <div class="imeToggle" role="group" aria-label="切换键盘体验示意">
+        <button type="button" data-mode="before" aria-pressed="true">预装体验</button>
+        <button type="button" data-mode="after" aria-pressed="false">系统适配方案</button>
+      </div>
+      <div class="imeScreen" aria-hidden="true">
+        <div class="imeField">短信 · 写消息</div>
+        <div class="imeMessages"><span>Meet at 7?</span><span>Sure, see you there.</span><span class="imeLast">I’ll send the address.</span></div>
+        <div class="imeKeys">
+          <div class="imeTools"><span>☺</span><span>English</span><span>⋯</span></div>
+          <div class="imeRow"><span>q</span><span>w</span><span>e</span><span>r</span><span>t</span><span>y</span><span>u</span><span>i</span><span>o</span><span>p</span></div>
+          <div class="imeRow"><span>a</span><span>s</span><span>d</span><span>f</span><span>g</span><span>h</span><span>j</span><span>k</span><span>l</span></div>
+          <div class="imeRow"><span>z</span><span>x</span><span>c</span><span>v</span><span>b</span><span>n</span><span>m</span></div>
+          <div class="imeRow"><span>123</span><span>space</span><span>↵</span></div>
+        </div>
+      </div>
+      <p class="imeState" aria-live="polite">示意：默认键盘偏高，遮住更多对话内容。</p>
+    </div>
+  </div>
+  <div class="imeCards">
+    <div class="imeItem"><h4>01 · 呼出更自然</h4><p>把桌面搜索和短信的键盘呼出、收起放在一起定义，让同一个动作在系统不同地方都有一致的反馈。</p></div>
+    <div class="imeItem"><h4>02 · 视觉更统一</h4><p>双方一起收紧竖屏键盘的整体高度，让文字内容多露一点；默认配色跟随系统，而不是沿用各自的风格。</p></div>
+    <div class="imeItem"><h4>03 · 单手更好用</h4><p>重新划定屏幕边缘的触控区域，目标是单手握持时少碰到边缘按键。</p></div>
+  </div>
+  <p class="imeNote">交互为方案示意，不是正式版本截图；展示的是体验优化方向，不代表全部功能已上线。</p>
+</section>
+<section class="evidence partnerCase" id="partner-experience" aria-labelledby="partner-title">
+  <span class="evidenceKicker">TRANSSION × LAZADA · 第三方服务合作方案</span>
+  <h3 id="partner-title">从聊天里的商品链接，直达商品页。</h3>
+  <p class="partnerIntro">叫车、搜索和购物有个共同问题：用户已经知道自己要做什么，却还得先找 App。以 Lazada 为例，我们探索让系统识别聊天中的商品链接，在用户复制后给出直达入口；包裹到站时，也能把取件信息带到系统里，不用再翻 App。</p>
+  <div class="partnerStory"><div class="partnerVisual">
+<figure><img src="assets/lazada-jump-concept.webp" alt="Lazada 商品链接聊天页面，顶部系统提示可打开商品"><figcaption><b>01</b> 复制后，系统给出直达入口</figcaption></figure>
+<figure><img src="assets/lazada-delivery-concept.webp" alt="系统桌面的智能建议卡显示取件码"><figcaption><b>02</b> 取件信息，直接在桌面可见</figcaption></figure>
+</div>
+<p class="partnerCredit">原方案示意 · 非上线截图</p>
+<figure class="partnerFigure">
+    <div class="partnerCompare">
+      <div class="partnerLane oldLane"><span class="partnerLabel">原路径</span>
+        <div class="partnerSteps"><span>复制商品链接</span><span>找并打开 App</span><span>粘贴链接</span><span>查看商品</span></div>
+      </div>
+      <div class="partnerLane newLane"><span class="partnerLabel">合作方案</span>
+        <div class="partnerSteps"><span>复制商品链接</span><span>点系统提示</span><span>直达商品页</span></div>
+      </div>
+    </div>
+    <figcaption>示意：以聊天中收到商品链接为例</figcaption>
+  </figure></div>
+</section>
 <div class="evidence"><span class="evidenceKicker">INFINIX / INDIA LAUNCH MATERIALS</span>
 <h3>Infinix GT 30 5G+</h3>
 <p>印度发布物料一边用渐变与绿色背光呈现 Cyber Mecha 2.0，一边把 GT 肩键放进横屏场景，并明确列出视频播放。同期预热的留档也提到 Gradient 渐变灯效；它是背部 Mecha Lights 的一种模式，不是肩键交互。</p>
@@ -500,6 +646,14 @@ $('#tryFeed').onclick=()=>moveFeed(!feed.classList.contains('seeVideo'))
 let startY=0
 $('.flowView').addEventListener('touchstart',e=>startY=e.touches[0].clientY,{passive:true})
 $('.flowView').addEventListener('touchend',e=>{const delta=startY-e.changedTouches[0].clientY;if(Math.abs(delta)>20)moveFeed(delta>0)},{passive:true})
+
+const imeDemo=document.querySelector('.imeDemo')
+if(imeDemo)imeDemo.querySelectorAll('button[data-mode]').forEach(btn=>btn.addEventListener('click',()=>{
+  imeDemo.dataset.mode=btn.dataset.mode
+  imeDemo.querySelectorAll('button[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)))
+  imeDemo.querySelector('.imeState').textContent=btn.dataset.mode==='after'?'示意：工具栏和键盘更紧凑，能看到更多对话；配色也与系统更接近。':'示意：默认键盘偏高，遮住更多对话内容。'
+}))
+
 if(location.hash)openPage(location.hash.slice(1),history.state?.y)
 
 </script></body></html>
