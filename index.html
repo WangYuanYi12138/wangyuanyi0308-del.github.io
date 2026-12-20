@@ -408,6 +408,7 @@ body:has(dialog[open]){overflow:hidden}
  .aboutSparkSticker{right:4%;top:59%}
  #about .aboutLine{font-size:clamp(22px,6.65vw,47px)}
 }
+#about .aboutBioLink{display:inline-block;margin-top:clamp(24px,3vw,42px);font-size:clamp(14px,1.5vw,20px)}
 </style>
 <body><div class="bar"><a class="backAll" href="#work">← 全部项目</a><a id="projectTop" href="#work"></a><a href="#top"><b>Keven Wang</b></a><button class="pill" onclick="menu.showModal()">Menu</button></div>
 <header id="top"><h1><svg viewBox="0 0 1300 235" role="img" aria-label="Keven Wang"><text x="33" y="185" textLength="1220" lengthAdjust="spacingAndGlyphs" font-family="Arial" font-weight="bold" font-size="234" letter-spacing="-19" fill="currentColor">Keven Wang</text></svg></h1>
@@ -433,7 +434,7 @@ body:has(dialog[open]){overflow:hidden}
 <g filter="url(#avatar-paper-edge)"><image href="assets/avatar-clear-line.webp" x="-55" y="71" width="1300" height="1300" clip-path="url(#avatar-tear)"/></g>
 </svg>
 </div><div class="edges"><a class="latest" href="#shape"><span>Featured</span><strong>Icon Shape</strong></a><div class="info"><b>王垣懿</b><small>OS Product Manager</small><small>Shenzhen, CN</small></div></div></header>
-<dialog id="menu"><button aria-label="关闭" onclick="menu.close()">×</button><a href="#top">Home</a><a href="#work">Work</a><a href="#career">Experience</a><a href="#about">About me</a></dialog>
+<dialog id="menu"><button aria-label="关闭" onclick="menu.close()">×</button><a href="#top">Home</a><a href="#work">Work</a><a href="#career">Experience</a><a href="about.html">About me</a></dialog>
 <dialog id="zoom" aria-label="项目原图"><img alt=""><span aria-live="polite"></span><div><button id="prev">上一张</button><button id="dismiss">关闭</button><button id="next">下一张</button></div></dialog><dialog id="showArt" aria-label="查看大图"><button aria-label="关闭大图" type="button">×</button><img alt=""><div><strong></strong><a target="_blank" rel="noopener noreferrer">查看官方来源 ↗</a></div></dialog><main><section id="work" aria-label="我的项目"><div class="collection"><h2>Selected work<svg viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M50 0Q55 45 100 50Q55 55 50 100Q45 55 0 50Q45 45 50 0"/></svg></h2>
 <div class="posters"><a class="poster nos" href="#nothing-os" aria-label="Nothing OS · 4.0 &amp; 4.1　/　5.0　/　5.1"><img class="layers50" src="assets/efc0781997c11a18d352d730.jpg" alt="Nothing OS 5.0 桌面分层"><span class="caption"><strong>Nothing OS</strong><small>4.0 &amp; 4.1　/　5.0　/　5.1</small></span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M5 6h13v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="poster ts" href="#transsion-os" aria-label="传音 · XOS  /  HiOS  /  itel OS"><span class="devices3"><img class="ix" src="assets/5a8628a99d1eccfcaf378832.webp" alt=""><img class="is" src="assets/2b4682a6a6e82ef4333a0dfa.png" alt=""><img class="tec" src="assets/db44014c031d897bdd0b8ac6.png" alt=""></span><span class="caption"><strong>传音</strong><small>XOS  /  HiOS  /  itel OS</small></span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M5 6h13v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="poster qb" href="#qq-browser" aria-label="腾讯 · QQ 浏览器"><span class="qbOrbit"><span class="qapp"><span class="qmark"><img src="assets/85d7d0f248a4a94afc9d0da0.png" alt=""></span></span><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M50 0Q55 45 100 50Q55 55 50 100Q45 55 0 50Q45 45 50 0"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M50 0Q55 45 100 50Q55 55 50 100Q45 55 0 50Q45 45 50 0"/></svg></span><span class="caption"><strong>腾讯</strong><small>QQ 浏览器</small></span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M5 6h13v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="poster tk" href="#trip-tiktok" aria-label="Trip.com × TikTok · 国际火车票 · TikTok 用户增长"><span class="ticketArt"><span class="railPass"><span class="boarding"><img src="assets/5250822fea3a6bc810954ac3.png" alt="Trip.com"><i>×</i><img src="assets/bbc11ec2309f967bbf965ecc.svg" alt="TikTok"></span><span class="stamp" aria-hidden="true"></span></span></span><span class="caption"><strong>国际火车票</strong><small>TikTok 用户增长</small></span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M5 6h13v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div></div></section><div class="portfolioPage" role="region" aria-label="Nothing OS" hidden id="nothing-os"><section id="oswork"><div class="opening">
 <div class="subhead"><h2>Nothing OS</h2><p>桌面、壁纸、锁屏与通知<br>产品经理 · 深圳</p></div>
@@ -591,13 +592,13 @@ body:has(dialog[open]){overflow:hidden}
     </svg>
     <svg class="aboutPortrait" viewBox="160 0 900 910" role="img" aria-label="Keven 的漫画头像，从撕纸边缘探出">
       <defs><clipPath id="aboutTear"><path d="M169 0H1050V844l-34 8-22-4-23 9-21-4-23 11-28-7-35 5-23-8-28 11-36-3-34 9-25-7-20 7-29-8-31 6-33-6-29 9-34-11-31 6-36-9-31 8-30-4-22 6-32-10-32 4-25-11-28 4-23-8-24 7-29-12-27-2-20-11Z"/></clipPath></defs>
-      <g filter="url(#avatar-paper-edge)"><image href="assets/avatar-clear-line.webp" width="1254" height="1254" clip-path="url(#aboutTear)"/></g>
+      <g filter="url(#avatar-paper-edge)"><image href="assets/about-avatar-curious.webp" width="1254" height="1254" clip-path="url(#aboutTear)"/></g>
     </svg>
-    <span class="aboutBubble" aria-hidden="true">直接上真机。</span>
+    <span class="aboutBubble" aria-hidden="true">What if?</span>
     <svg class="aboutSparkSticker" viewBox="0 0 100 100" aria-hidden="true"><path fill="#ffd76c" stroke="#fffdf3" stroke-width="5" stroke-linejoin="round" d="M50 7Q57 43 93 50Q57 57 50 93Q43 57 7 50Q43 43 50 7Z"/></svg>
   </div>
-  <p class="aboutLine">我用 AI 把「要不试试？」<br>变成<strong>「上手试试。」</strong></p>
-  <p class="aboutBio">我在 Nothing 做手机操作系统产品。我用 AI 把点子写成能装上手机的原型：让壁纸跟着桌面布局变化，或把生硬的主题切换改顺。比起在文档里争论好不好用，我更愿意拿出手机，试给你看。</p>
+  <p class="aboutLine" lang="en">Someone who’s never quite sold on<br><strong>“close enough.”</strong></p>
+  <a class="pill aboutBioLink" href="about.html">More about me <span aria-hidden="true">↗</span></a>
 </section>
 </main><footer>© Keven Wang 2026<a class="pill" href="#top">Back to top</a></footer>
 <script>
