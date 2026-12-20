@@ -385,29 +385,30 @@ body:has(dialog[open]){overflow:hidden}
 .partnerVisual figcaption b{color:#98482c;margin-right:3px}
 .partnerCredit{color:#614e46;font-size:12px;margin-top:6px}
 @media(max-width:700px){.adSplit{grid-template-columns:1fr}.adPhoto{max-width:470px}.partnerVisual img{border-width:3px}.partnerVisual{gap:9px}}
-
-.stage.stageIllustrated{top:clamp(173px,29%,295px);width:min(34vw,48svh,410px);animation:none;isolation:isolate}
-.stageIllustrated:before{content:none}
-.stageIllustrated .faceIllustrated{display:block;position:relative;inset:auto;width:100%;height:auto;z-index:-1;filter:drop-shadow(0 0 14px #c3c7fc12)}
-.stageIllustrated .star{top:17%;left:81%;width:11%;filter:none;rotate:12deg}
-.stageIllustrated:hover .star{transform:translateY(-4px) rotate(9deg);transition:transform .2s}
-.stageIllustrated .badge{top:auto;bottom:-6%;transform:translateY(100%);width:24%;height:6.5%;border:0;box-shadow:none;background:#ffffff0c;border-radius:20px;color:#fffdf3b8;font:600 11px/1 Arial;letter-spacing:0;rotate:none;animation:none}
-.stageIllustrated .nothing{left:-1.5%}.stageIllustrated .nothing svg{width:74%}
-.stageIllustrated .trip{left:25%}.stageIllustrated .ten{left:51%}.stageIllustrated .trans{left:77%}
-@media(max-width:760px){.stage.stageIllustrated{top:27%;width:min(76vw,44svh,330px)}.stageIllustrated .badge{bottom:-9%;height:8.8%;font-size:9px}}
-@media(prefers-reduced-motion:reduce){.stageIllustrated:hover .star{transform:none}}
-
 </style>
 <body><div class="bar"><a class="backAll" href="#work">← 全部项目</a><a id="projectTop" href="#work"></a><a href="#top"><b>Keven Wang</b></a><button class="pill" onclick="menu.showModal()">Menu</button></div>
 <header id="top"><h1><svg viewBox="0 0 1300 235" role="img" aria-label="Keven Wang"><text x="33" y="185" textLength="1220" lengthAdjust="spacingAndGlyphs" font-family="Arial" font-weight="bold" font-size="234" letter-spacing="-19" fill="currentColor">Keven Wang</text></svg></h1>
 <nav><button aria-label="打开目录" onclick="menu.showModal()">=</button><a href="#work">Explore work</a></nav>
-<div class="stage stageIllustrated">
-<svg class="star" viewBox="0 0 100 100"><path fill="#f6a0b6" d="M50 3Q55 45 97 50Q55 55 50 97Q45 55 3 50Q45 45 50 3"/></svg>
+<div class="stage">
+<svg class="star" viewBox="0 0 100 100"><path fill="#ffd345" stroke="#fff7d2" stroke-width="3" d="M50 3Q55 45 97 50Q55 55 50 97Q45 55 3 50Q45 45 50 3"/></svg>
+<svg class="heart" viewBox="0 0 100 95"><defs><radialGradient id="red" cx=".28" cy=".2" r=".75"><stop stop-color="#ffab8b"/><stop offset=".42" stop-color="#ff513f"/><stop offset="1" stop-color="#c42322"/></radialGradient></defs><path fill="url(#red)" d="M50 90Q-11 46 5 19Q22 -7 50 17Q78 -7 95 19Q111 46 50 90"/></svg>
 <button class="badge nothing" data-company="nothing" aria-label="Nothing"><svg viewBox="0 0 45 7" id="dots"></svg></button>
 <button class="badge trip" data-company="trip"><span>Trip<i>.</i>com</span></button>
 <button class="badge ten" data-company="tencent">Tencent</button>
 <button class="badge trans" data-company="transsion">TRANSSION</button>
-<img class="face faceIllustrated" src="assets/avatar-clear-line.webp" alt="王垣懿的清线漫画头像" width="1254" height="1254">
+<svg class="face" viewBox="-64 115 1280 1280" role="img" aria-label="王垣懿的漫画撕纸头像">
+<defs>
+<clipPath id="avatar-tear"><path d="M90 342 L130 340 L170 342 L199 340 L211 337 L212 339 L215 338 L218 339 L221 343 L224 346 L227 346 L230 343 L233 340 L236 340 L239 342 L242 342 L245 340 L248 336 L251 335 L254 338 L257 342 L260 344 L263 343 L266 342 L269 344 L272 349 L275 352 L278 352 L281 348 L284 347 L287 348 L290 350 L293 350 L296 347 L299 344 L302 344 L305 347 L308 351 L311 352 L314 350 L317 350 L320 354 L323 359 L326 362 L329 361 L332 358 L335 357 L338 359 L341 361 L344 360 L347 357 L350 353 L353 354 L356 357 L359 359 L362 359 L365 357 L368 357 L371 361 L374 366 L377 368 L380 366 L383 364 L386 364 L389 366 L392 368 L395 366 L398 361 L401 358 L404 359 L407 361 L410 363 L413 362 L416 359 L419 360 L422 364 L425 369 L428 370 L431 369 L434 367 L437 368 L440 371 L443 372 L446 370 L449 366 L452 363 L455 365 L458 367 L461 368 L464 366 L467 364 L470 365 L473 370 L476 374 L479 375 L482 374 L485 373 L488 375 L491 378 L494 379 L497 377 L500 372 L503 370 L506 372 L509 374 L512 373 L515 370 L518 368 L521 370 L524 374 L527 377 L530 377 L533 375 L536 375 L539 378 L542 381 L545 381 L548 378 L551 373 L554 372 L557 373 L560 374 L563 373 L566 369 L569 367 L572 369 L575 373 L578 375 L581 375 L584 373 L587 373 L590 377 L593 380 L596 380 L599 376 L602 373 L605 373 L608 375 L611 375 L614 373 L617 369 L620 367 L623 370 L626 374 L629 375 L632 374 L635 373 L638 374 L641 378 L644 382 L647 381 L650 377 L653 375 L656 375 L659 377 L662 377 L665 373 L668 369 L671 368 L674 370 L677 373 L680 373 L683 371 L686 370 L689 372 L692 376 L695 379 L698 377 L701 374 L704 372 L707 372 L710 374 L713 372 L716 368 L719 364 L722 363 L725 365 L728 367 L731 366 L734 363 L737 363 L740 365 L743 370 L746 372 L749 370 L752 367 L755 366 L758 368 L761 369 L764 367 L767 363 L770 359 L773 359 L776 361 L779 362 L782 361 L785 358 L788 358 L791 362 L794 366 L797 367 L800 365 L803 363 L806 363 L809 366 L812 367 L815 364 L818 359 L821 356 L824 356 L827 358 L830 358 L833 355 L836 352 L839 352 L842 356 L845 359 L848 360 L851 357 L854 356 L857 357 L860 359 L863 359 L866 356 L869 351 L872 348 L875 348 L878 350 L881 348 L884 345 L887 342 L890 342 L893 346 L896 349 L899 349 L902 346 L905 345 L908 348 L911 350 L914 351 L917 347 L920 343 L923 341 L926 342 L929 343 L932 341 L935 337 L938 335 L941 336 L944 340 L947 342 L950 341 L953 339 L956 339 L959 342 L962 345 L965 345 L968 341 L990 342 L1030 340 L1070 343 L1070 1390 H90Z"/></clipPath>
+<filter id="avatar-paper-edge" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+<feComponentTransfer in="SourceAlpha" result="solid"><feFuncA type="discrete" tableValues="0 0 0 1"/></feComponentTransfer>
+<feMorphology in="solid" operator="dilate" radius="10" result="outline"/>
+<feFlood flood-color="#fffdf4" result="paper"/>
+<feComposite in="paper" in2="outline" operator="in" result="rim"/>
+<feMerge><feMergeNode in="rim"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<g filter="url(#avatar-paper-edge)"><image href="assets/avatar-clear-line.webp" x="-55" y="71" width="1300" height="1300" clip-path="url(#avatar-tear)"/></g>
+</svg>
 </div><div class="edges"><a class="latest" href="#shape"><span>Featured</span><strong>Icon Shape</strong></a><div class="info"><b>王垣懿</b><small>OS Product Manager</small><small>Shenzhen, CN</small></div></div></header>
 <dialog id="menu"><button aria-label="关闭" onclick="menu.close()">×</button><a href="#top">Home</a><a href="#work">Work</a><a href="#career">Experience</a><a href="#about">About me</a></dialog>
 <dialog id="zoom" aria-label="项目原图"><img alt=""><span aria-live="polite"></span><div><button id="prev">上一张</button><button id="dismiss">关闭</button><button id="next">下一张</button></div></dialog><dialog id="showArt" aria-label="查看大图"><button aria-label="关闭大图" type="button">×</button><img alt=""><div><strong></strong><a target="_blank" rel="noopener noreferrer">查看官方来源 ↗</a></div></dialog><main><section id="work" aria-label="我的项目"><div class="collection"><h2>Selected work<svg viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M50 0Q55 45 100 50Q55 55 50 100Q45 55 0 50Q45 45 50 0"/></svg></h2>
