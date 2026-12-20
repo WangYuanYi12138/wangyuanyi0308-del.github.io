@@ -385,6 +385,29 @@ body:has(dialog[open]){overflow:hidden}
 .partnerVisual figcaption b{color:#98482c;margin-right:3px}
 .partnerCredit{color:#614e46;font-size:12px;margin-top:6px}
 @media(max-width:700px){.adSplit{grid-template-columns:1fr}.adPhoto{max-width:470px}.partnerVisual img{border-width:3px}.partnerVisual{gap:9px}}
+
+#about.aboutStory{display:block;background:#292929;color:#fffdf3;text-align:center;padding:clamp(64px,8.5vw,128px) max(5%,calc((100% - 1460px)/2)) clamp(70px,9vw,145px);overflow:hidden}
+#about .aboutLabel{font:bold clamp(32px,6.1vw,92px)/.96 Arial,sans-serif;letter-spacing:-.075em;margin:0;transform:rotate(-2deg)}
+#about .aboutLabel span{color:var(--pink);display:block;margin-top:.14em}
+.aboutScene{position:relative;width:min(67vw,760px);aspect-ratio:2;margin:clamp(49px,7.5vw,114px) auto 0;isolation:isolate}
+.aboutPortrait{position:absolute;left:50%;bottom:0;width:53%;height:auto;transform:translateX(-50%);overflow:visible}
+.aboutBubble{position:absolute;left:72%;top:8%;white-space:nowrap;color:#292929;background:var(--pink);border-radius:999px;padding:.67em 1.15em;transform:rotate(-7deg);font:bold clamp(12px,1.8vw,22px)/1.1 Arial,"PingFang SC",sans-serif;box-shadow:0 4px 0 #0003}
+.aboutBubble:after{content:"";position:absolute;top:76%;left:17%;width:16%;height:40%;background:inherit;clip-path:polygon(0 0,100% 0,4% 100%)}
+.aboutGridSticker,.aboutSparkSticker{position:absolute;height:auto;overflow:visible;filter:drop-shadow(0 5px 0 #0003)}
+.aboutGridSticker{width:19%;left:5%;top:31%;transform:rotate(-13deg)}
+.aboutSparkSticker{width:13%;right:4%;top:56%;transform:rotate(11deg)}
+#about .aboutLine{position:relative;text-wrap:balance;font-weight:900;font-size:clamp(34px,6.2vw,94px);line-height:1.17;letter-spacing:-.065em;max-width:none;margin:.06em auto 0}
+#about .aboutLine strong{color:var(--pink)}
+#about .aboutBio{font-size:clamp(16px,1.5vw,22px);line-height:1.85;max-width:31em;margin:clamp(23px,3vw,45px) auto 0;color:#f2e8df;text-wrap:pretty}
+#career .careerEarlier{padding-top:16px;font-size:14px;opacity:.72;margin:0;max-width:60ch}
+.stage .badge.trans{font-size:5.5cqw;letter-spacing:.05em}
+@media(max-width:760px){
+ #about.aboutStory{padding:65px 5.5% 74px}
+ .aboutScene{width:100%;margin-top:48px}
+ .aboutBubble{left:auto;right:1%;top:9%;padding:.65em .95em}
+ .aboutSparkSticker{right:4%;top:59%}
+ #about .aboutLine{font-size:clamp(22px,6.65vw,47px)}
+}
 </style>
 <body><div class="bar"><a class="backAll" href="#work">← 全部项目</a><a id="projectTop" href="#work"></a><a href="#top"><b>Keven Wang</b></a><button class="pill" onclick="menu.showModal()">Menu</button></div>
 <header id="top"><h1><svg viewBox="0 0 1300 235" role="img" aria-label="Keven Wang"><text x="33" y="185" textLength="1220" lengthAdjust="spacingAndGlyphs" font-family="Arial" font-weight="bold" font-size="234" letter-spacing="-19" fill="currentColor">Keven Wang</text></svg></h1>
@@ -395,7 +418,7 @@ body:has(dialog[open]){overflow:hidden}
 <button class="badge nothing" data-company="nothing" aria-label="Nothing"><svg viewBox="0 0 45 7" id="dots"></svg></button>
 <button class="badge trip" data-company="trip"><span>Trip<i>.</i>com</span></button>
 <button class="badge ten" data-company="tencent">Tencent</button>
-<button class="badge trans" data-company="transsion">TRANSSION</button>
+<button class="badge trans" data-company="transsion">传音</button>
 <svg class="face" viewBox="-64 115 1280 1280" role="img" aria-label="王垣懿的漫画撕纸头像">
 <defs>
 <clipPath id="avatar-tear"><path d="M90 342 L130 340 L170 342 L199 340 L211 337 L212 339 L215 338 L218 339 L221 343 L224 346 L227 346 L230 343 L233 340 L236 340 L239 342 L242 342 L245 340 L248 336 L251 335 L254 338 L257 342 L260 344 L263 343 L266 342 L269 344 L272 349 L275 352 L278 352 L281 348 L284 347 L287 348 L290 350 L293 350 L296 347 L299 344 L302 344 L305 347 L308 351 L311 352 L314 350 L317 350 L320 354 L323 359 L326 362 L329 361 L332 358 L335 357 L338 359 L341 361 L344 360 L347 357 L350 353 L353 354 L356 357 L359 359 L362 359 L365 357 L368 357 L371 361 L374 366 L377 368 L380 366 L383 364 L386 364 L389 366 L392 368 L395 366 L398 361 L401 358 L404 359 L407 361 L410 363 L413 362 L416 359 L419 360 L422 364 L425 369 L428 370 L431 369 L434 367 L437 368 L440 371 L443 372 L446 370 L449 366 L452 363 L455 365 L458 367 L461 368 L464 366 L467 364 L470 365 L473 370 L476 374 L479 375 L482 374 L485 373 L488 375 L491 378 L494 379 L497 377 L500 372 L503 370 L506 372 L509 374 L512 373 L515 370 L518 368 L521 370 L524 374 L527 377 L530 377 L533 375 L536 375 L539 378 L542 381 L545 381 L548 378 L551 373 L554 372 L557 373 L560 374 L563 373 L566 369 L569 367 L572 369 L575 373 L578 375 L581 375 L584 373 L587 373 L590 377 L593 380 L596 380 L599 376 L602 373 L605 373 L608 375 L611 375 L614 373 L617 369 L620 367 L623 370 L626 374 L629 375 L632 374 L635 373 L638 374 L641 378 L644 382 L647 381 L650 377 L653 375 L656 375 L659 377 L662 377 L665 373 L668 369 L671 368 L674 370 L677 373 L680 373 L683 371 L686 370 L689 372 L692 376 L695 379 L698 377 L701 374 L704 372 L707 372 L710 374 L713 372 L716 368 L719 364 L722 363 L725 365 L728 367 L731 366 L734 363 L737 363 L740 365 L743 370 L746 372 L749 370 L752 367 L755 366 L758 368 L761 369 L764 367 L767 363 L770 359 L773 359 L776 361 L779 362 L782 361 L785 358 L788 358 L791 362 L794 366 L797 367 L800 365 L803 363 L806 363 L809 366 L812 367 L815 364 L818 359 L821 356 L824 356 L827 358 L830 358 L833 355 L836 352 L839 352 L842 356 L845 359 L848 360 L851 357 L854 356 L857 357 L860 359 L863 359 L866 356 L869 351 L872 348 L875 348 L878 350 L881 348 L884 345 L887 342 L890 342 L893 346 L896 349 L899 349 L902 346 L905 345 L908 348 L911 350 L914 351 L917 347 L920 343 L923 341 L926 342 L929 343 L932 341 L935 337 L938 335 L941 336 L944 340 L947 342 L950 341 L953 339 L956 339 L959 342 L962 345 L965 345 L968 341 L990 342 L1030 340 L1070 343 L1070 1390 H90Z"/></clipPath>
@@ -452,7 +475,7 @@ body:has(dialog[open]){overflow:hidden}
 <div id="others"><article id="live" class="piece"><div class="gallery g1"><button class="shot" aria-label="放大查看桌面布局与动态壁纸联动"><img loading="lazy" src="assets/c78efe8347bd4e74b6261d63.gif" alt="桌面布局与动态壁纸联动"></button></div><div class="words"><span class="tag">动态壁纸 · 原始动图</span><h3>Live Wallpaper</h3><h4>挪动组件，壁纸也跟着让位。</h4><p>大组件挡住了喜欢的图案，过去只能反复挪位置。我让桌面把布局坐标传给壁纸，让画面里的元素跟着图标和组件重新排列。</p></div></article><article id="reframe" class="piece"><div class="gallery g3"><button class="shot" aria-label="放大查看图库推荐列表"><img loading="lazy" src="assets/931c73c28b63cf7a51e9f1bb.webp" alt="图库推荐列表"></button><button class="shot" aria-label="放大查看锁屏搭配预览"><img loading="lazy" src="assets/757e6b6d3b3c9a7bcd728667.webp" alt="锁屏搭配预览"></button><button class="shot" aria-label="放大查看照片与时钟搭配"><img loading="lazy" src="assets/280e7c75f6045c168d73d56b.webp" alt="照片与时钟搭配"></button></div><div class="words"><span class="tag">端侧 AI · 真机原型</span><h3>Reframe</h3><h4>选照片时，就能看到锁屏效果。</h4><p>在班加罗尔的访谈里，有人把家人放在桌面，有人把信仰放在锁屏。我用 NIMA 和 ML Kit 在本机筛选照片，把照片、裁切和时钟放在一起预览，让用户少试几次。</p></div></article><article class="piece" id="arrange"><div class="gallery"><button class="shot" aria-label="放大批量整理 · 同时选中三个应用"><img src="assets/209f5241c9e0ad8f0de5185d.png" alt="批量整理 · 同时选中三个应用"></button></div><div class="words"><span class="tag">LAUNCHER　/　桌面整理</span><h3>Arrange</h3><h4>三个图标，一次搬走。</h4><p>长按桌面进入整理模式，点选想一起移动的应用。红色勾选标出已选图标，其他图标仍在原位，方便对照。选好后，整组拖到目标位置。</p></div></article><article id="pay" class="piece"><div class="gallery g1"><button class="shot" aria-label="放大查看印度市场 · 支付应用与扫码快捷方式"><img loading="lazy" src="assets/9820afc227fbaeb644afb1f9.webp" alt="印度市场 · 支付应用与扫码快捷方式"></button></div><div class="words"><span class="tag">印度市场 · 锁屏快捷方式</span><h3>Fast Pay</h3><h4>把常用的扫码入口放到最前面。</h4><p>在印度，配置锁屏扫码快捷方式需要从所有应用里找支付入口。我把已安装的 PhonePe、Google Pay 和 Paytm 放到推荐区，没装的应用自动隐藏。</p></div></article><article id="rcb" class="piece"><div class="gallery g1"><button class="shot" aria-label="放大查看RCB 联名主题 · 红蓝配色"><img loading="lazy" src="assets/1ae6b2aa6991fb1eb4554407.png" alt="RCB 联名主题 · 红蓝配色"></button></div><div class="words"><span class="tag">联名主题 · Royal Challengers Bengaluru</span><h3>RCB Edition</h3><h4>给 20% 的图标一点球队色彩。</h4><p>球迷想换个主队配色，又不想打乱熟悉的桌面。我保留了应用的位置和大部分图标的灰阶，让少量图标带上红蓝色。点一下 Shuffle，就能换一组高亮。</p></div></article></div></section><section class="stats"><span class="tag">2026.11.27 — 12.17　/　AI 辅助开发</span><h2>51 builds.<br>Three weeks.</h2><p>动效生硬了半拍，写进文档很难说清。我开始自己改 Android 源码，装到手机上，反复试。三周里，我做了 51 个真机测试包，其中 34 个来自 Launcher，13 个来自壁纸选择器，另外 4 个用于电话和测试。</p></section>
 
 <div class="endNav"><a href="#work">← 全部项目</a><a href="#transsion-os">传音 →</a></div></div><div class="portfolioPage" role="region" aria-label="传音" hidden id="transsion-os"><section class="opening tPage">
-<div class="subhead"><h2>Transsion</h2><p>传音控股 · OS 系统规划实习生<br>2024.07 — 2025.03</p></div>
+<div class="subhead"><h2>传音</h2><p>传音 · OS 系统规划实习生<br>2024.07 — 2025.03</p></div>
 <div class="triptych brands"><figure>
 <button class="artZoom" type="button" aria-label="放大查看 XOS Infinix" data-source="https://www.infinixmobility.com/xos/"><img src="assets/78ca7164fb13945e4d88097f.webp" alt="XOS · Infinix"><span class="enlarge" aria-hidden="true">＋</span></button>
 <figcaption><b>XOS</b><span>Infinix</span></figcaption></figure><figure>
@@ -537,7 +560,7 @@ body:has(dialog[open]){overflow:hidden}
 <figure><button class="artZoom evidenceZoom" type="button" aria-label="放大：Infinix GT 30 5G+ 肩键宣传图，列出视频播放用途" data-source="https://www.flipkart.com/infinix-gt-30-5g-cyber-blue-256-cyber-blue-gb/p/itm6b6c624adbfc7"><img src="assets/gt30-shoulder-triggers.webp" alt="Infinix GT 30 5G+ 肩键宣传图，列出视频播放用途" loading="lazy"><span class="enlarge" aria-hidden="true">＋</span></button><figcaption>02 · GT 肩键 / 宣传图明确列出视频播放</figcaption></figure></div>
 <div class="credit"><a target="_blank" rel="noopener noreferrer" href="https://www.flipkart.com/infinix-gt-30-5g-cyber-blue-256-cyber-blue-gb/p/itm6b6c624adbfc7">Flipkart 商品物料 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.mymobileindia.com/infinix-gt-30-5g-launching-on-august-8-flipkart-reveals-key-specs-colour-and-features/">印度预热留档：Gradient ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.infinixmobility.com/gt-30">Infinix 全球产品页 ↗</a></div></div>
 </section>
-<div class="endNav"><a href="#work">← 全部项目</a><a href="#qq-browser">QQ 浏览器 →</a></div></div><div class="portfolioPage" role="region" aria-label="腾讯" hidden id="qq-browser"><section class="opening qPage"><div class="subhead"><h2>QQ 浏览器</h2><p>腾讯 · 产品实习生<br>2024.02 — 2024.05</p></div>
+<div class="endNav"><a href="#work">← 全部项目</a><a href="#qq-browser">QQ 浏览器 →</a></div></div><div class="portfolioPage" role="region" aria-label="Tencent" hidden id="qq-browser"><section class="opening qPage"><div class="subhead"><h2>QQ 浏览器</h2><p>Tencent · 产品实习生<br>2024.02 — 2024.05</p></div>
 <div class="featureStory">
 <figure class="qqEvidence"><span class="evidenceKicker">TENCENT / OFFICIAL PRODUCT REFERENCE</span>
 <button class="artZoom evidenceZoom" type="button" aria-label="放大：腾讯官方展示：QQ 浏览器首页视频卡和沉浸式横竖版视频" data-source="https://i.gtimg.cn/ams-web/xq/Tencentkandiansaleskit.pdf#page=23"><img src="assets/qq-official-video-feed-2020.webp" alt="腾讯官方展示：QQ 浏览器首页视频卡和沉浸式横竖版视频" loading="lazy"><span class="enlarge" aria-hidden="true">＋</span></button>
@@ -548,17 +571,34 @@ body:has(dialog[open]){overflow:hidden}
 <div class="credit">2024 年项目 A/B 测试结果<a target="_blank" rel="noopener noreferrer" href="https://browser.qq.com/">QQ 浏览器 ↗</a></div></div></div><details class="feedDemo"><summary>查看当时的交互流程示意（非官方截图）</summary><div class="flowShow"><div class="flowPhone"><div class="flowTop"><img src="assets/64e2aa8eeb8116350ff19bba.png" alt="QQ 浏览器"></div>
 <div class="flowView"><div class="paperStack"><div class="storyArticle"><b>日落时分的海湾</b><div class="bay"></div><i></i><i></i><i></i><small>全文完</small></div><div class="storyVideo"><span>▶</span><small>视频流</small></div></div></div>
 <button type="button" id="tryFeed" aria-pressed="false">↑ 上滑看视频</button></div></div></details></section>
-<div class="endNav"><a href="#work">← 全部项目</a><a href="#trip-tiktok">Trip.com × TikTok →</a></div></div><div class="portfolioPage" role="region" aria-label="国际火车票" hidden id="trip-tiktok"><section class="opening tripPage"><div class="subhead"><h2>Trip.com <i>×</i> TikTok</h2><p>携程 · 国际火车票用户增长实习生<br>2024.05 — 2024.08</p></div>
+<div class="endNav"><a href="#work">← 全部项目</a><a href="#trip-tiktok">Trip.com × TikTok →</a></div></div><div class="portfolioPage" role="region" aria-label="国际火车票" hidden id="trip-tiktok"><section class="opening tripPage"><div class="subhead"><h2>Trip.com <i>×</i> TikTok</h2><p>Trip.com · 国际火车票用户增长实习生<br>2024.05 — 2024.08</p></div>
 <div class="featureStory"><div class="ticketShow"><span class="railPass"><span class="boarding"><img src="assets/5250822fea3a6bc810954ac3.png" alt="Trip.com"><i>×</i><img src="assets/bbc11ec2309f967bbf965ecc.svg" alt="TikTok"></span><span class="stamp" aria-hidden="true"></span></span><div class="railInfo"><span>TIKTOK</span><i></i><span>TRIP.COM</span></div></div><div class="storyCopy">
 <h3>从一条短视频<br>到一张火车票。</h3><p>我从零搭建了 TikTok 官方账号到 Trip.com 的拉新路径，和 TrainPal 账号及当地创作者一起做内容。我们把用户可以直接搜索的关键词放进帖子，让感兴趣的人回到 Trip.com 找到对应的火车票。</p>
 <div class="numbers"><div><b>23,000+</b>实习期间累计新增用户</div></div><div class="credit"></div></div></div></section>
 <div class="endNav"><a href="#work">← 全部项目</a><a href="#nothing-os">Nothing OS →</a></div></div><section id="career"><h2>Where I’ve been</h2>
 <details id="nothing" open><summary><time>2026.07 — NOW</time><b>Nothing</b></summary><p>AI & OS 产品经理 · 深圳<br>我负责桌面、壁纸、锁屏、通知和电话等模块。除了写产品方案，我也做可以拿在手里试的原型。比如挪动一个桌面组件时，让动态壁纸跟着它重新构图。</p></details>
-<details id="transsion"><summary><time>2024.07 — 2025.03</time><b>Transsion</b></summary><p>传音控股 · OS 系统规划实习生<br>我参与海外手机系统的输入法、第三方应用接入与广告治理，还为 Infinix GT30 设计了视频场景里的肩键交互，并申请了专利。</p></details>
-<details id="trip"><summary><time>2024.05 — 2024.08</time><b>Trip.com</b></summary><p>携程 · 国际火车票用户增长实习生<br>我从零搭建了从 TikTok 官方账号到 Trip.com 的转化路径，和 TrainPal 账号及创作者一起做内容。实习期间累计拉新超过 23,000 人。</p></details>
-<details id="tencent"><summary><time>2024.02 — 2024.05</time><b>Tencent</b></summary><p>腾讯 · QQ 浏览器产品实习生<br>用户看完推送文章，下一步会去哪？我重新设计了文章落地页，让用户继续下滑就能进入视频流。A/B 测试中，视频分发时长提升了 2.32%。</p></details>
-<details><summary><time>2023.02 — 2023.05</time><b>Neusoft</b></summary><p>东软集团 · 见习软件工程师<br>参与本田 SUV 车载仪表自适应调光模块的设计和代码优化。那时我关注的屏幕，在方向盘后面。</p></details></section>
-<section id="about"><img src="assets/4fdbca34296828de3bb13539.jpg" alt="日落时在水边的王垣懿"><div><h2>Hi, I’m<br>Keven.</h2><p>我是王垣懿，在深圳做手机操作系统产品。本科在大连学网络工程，读研去了重庆，做过城市碳排放预测，也当过校合唱团团长。</p><p>以前我会对着一张地图研究一座城市怎么变化。现在我喜欢看别人怎么摆桌面、怎么选壁纸，听他们讲为什么那张照片一直舍不得换。</p></div></section>
+<details id="transsion"><summary><time>2024.07 — 2025.03</time><b>传音</b></summary><p>传音 · OS 系统规划实习生<br>我参与海外手机系统的输入法、第三方应用接入与广告治理，还为 Infinix GT30 设计了视频场景里的肩键交互，并申请了专利。</p></details>
+<details id="trip"><summary><time>2024.05 — 2024.08</time><b>Trip.com</b></summary><p>Trip.com · 国际火车票用户增长实习生<br>我从零搭建了从 TikTok 官方账号到 Trip.com 的转化路径，和 TrainPal 账号及创作者一起做内容。实习期间累计拉新超过 23,000 人。</p></details>
+<details id="tencent"><summary><time>2024.02 — 2024.05</time><b>Tencent</b></summary><p>Tencent · QQ 浏览器产品实习生<br>用户看完推送文章，下一步会去哪？我重新设计了文章落地页，让用户继续下滑就能进入视频流。A/B 测试中，视频分发时长提升了 2.32%。</p></details>
+<p class="careerEarlier">更早的经历：东软集团 · 见习软件工程师（2023.02 — 2023.05）。参与本田 SUV 车载仪表的自适应调光设计与代码优化。</p></section>
+<section id="about" class="aboutStory" aria-labelledby="aboutHeading">
+  <h2 id="aboutHeading" class="aboutLabel">About <span>This Guy</span></h2>
+  <div class="aboutScene">
+    <svg class="aboutGridSticker" viewBox="0 0 100 87" aria-hidden="true">
+      <rect x="7" y="7" width="86" height="72" rx="15" fill="#bdb5ff" stroke="#fffdf3" stroke-width="5"/>
+      <g fill="#332b57"><rect x="22" y="22" width="23" height="19" rx="4"/><rect x="55" y="22" width="23" height="19" rx="4"/><rect x="22" y="49" width="23" height="16" rx="4"/></g>
+      <path d="M59 57h15" stroke="#332b57" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+    <svg class="aboutPortrait" viewBox="160 0 900 910" role="img" aria-label="Keven 的漫画头像，从撕纸边缘探出">
+      <defs><clipPath id="aboutTear"><path d="M169 0H1050V844l-34 8-22-4-23 9-21-4-23 11-28-7-35 5-23-8-28 11-36-3-34 9-25-7-20 7-29-8-31 6-33-6-29 9-34-11-31 6-36-9-31 8-30-4-22 6-32-10-32 4-25-11-28 4-23-8-24 7-29-12-27-2-20-11Z"/></clipPath></defs>
+      <g filter="url(#avatar-paper-edge)"><image href="assets/avatar-clear-line.webp" width="1254" height="1254" clip-path="url(#aboutTear)"/></g>
+    </svg>
+    <span class="aboutBubble" aria-hidden="true">直接上真机。</span>
+    <svg class="aboutSparkSticker" viewBox="0 0 100 100" aria-hidden="true"><path fill="#ffd76c" stroke="#fffdf3" stroke-width="5" stroke-linejoin="round" d="M50 7Q57 43 93 50Q57 57 50 93Q43 57 7 50Q43 43 50 7Z"/></svg>
+  </div>
+  <p class="aboutLine">我用 AI 把「要不试试？」<br>变成<strong>「上手试试。」</strong></p>
+  <p class="aboutBio">我在 Nothing 做手机操作系统产品。我用 AI 把点子写成能装上手机的原型：让壁纸跟着桌面布局变化，或把生硬的主题切换改顺。比起在文档里争论好不好用，我更愿意拿出手机，试给你看。</p>
+</section>
 </main><footer>© Keven Wang 2026<a class="pill" href="#top">Back to top</a></footer>
 <script>
 const $=s=>document.querySelector(s);
